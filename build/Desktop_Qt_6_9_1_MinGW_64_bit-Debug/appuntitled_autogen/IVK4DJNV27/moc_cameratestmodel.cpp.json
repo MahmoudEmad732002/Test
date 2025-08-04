@@ -1,0 +1,154 @@
+{
+    "classes": [
+        {
+            "className": "CameraTestModel",
+            "lineNumber": 12,
+            "object": true,
+            "qualifiedClassName": "CameraTestModel",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "sending",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 0,
+                    "name": "sendingStatusChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "count",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 1,
+                    "name": "framesSentChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "error",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 2,
+                    "name": "errorOccurred",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "message",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 3,
+                    "name": "statusMessageChanged",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "targetIP",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "targetPort",
+                            "type": "int"
+                        },
+                        {
+                            "name": "fps",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 4,
+                    "name": "startSending",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "targetIP",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "targetPort",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 5,
+                    "isCloned": true,
+                    "name": "startSending",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 6,
+                    "name": "stopSending",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 7,
+                    "isConst": true,
+                    "name": "isSending",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "width",
+                            "type": "int"
+                        },
+                        {
+                            "name": "height",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 8,
+                    "name": "setFrameSize",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "quality",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 9,
+                    "name": "setQuality",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 10,
+                    "name": "generateAndSendFrame",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "cameratestmodel.h",
+    "outputRevision": 69
+}
