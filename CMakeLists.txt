@@ -55,6 +55,37 @@ qt_add_qml_module(appuntitled
         SOURCES
         SOURCES models/thermalcameramodel.h models/thermalcameramodel.cpp
         SOURCES viewmodels/thermalcameraviewmodel.h viewmodels/thermalcameraviewmodel.cpp
+        QML_FILES views/MainContentView.qml
+        QML_FILES views/TopControlBar.qml
+        QML_FILES views/TopBarButton.qml
+        QML_FILES views/CameraControlBar.qml
+        QML_FILES views/CameraDisplayArea.qml
+        QML_FILES views/TelemetryPanel.qml
+        QML_FILES views/TelemetryDataItem.qml
+        QML_FILES views/PanelHeader.qml
+        QML_FILES views/ControlsPanel.qml
+        QML_FILES views/JoystickControlSection.qml
+        QML_FILES views/JoystickButton.qml
+        QML_FILES views/JoystickSpinBox.qml
+        QML_FILES views/PIDGainsControlSection.qml
+        QML_FILES views/PIDGainsGroup.qml
+        QML_FILES views/PIDSpinBox.qml
+        QML_FILES views/CameraControlSection.qml
+        QML_FILES views/TestPanel.qml
+        QML_FILES views/TestTargetSettings.qml
+        QML_FILES views/TestFrameSettings.qml
+        QML_FILES views/TestStatusDisplay.qml
+        QML_FILES views/CapturePanel.qml
+        QML_FILES views/MapPanel.qml
+        QML_FILES views/PlaneMarker.qml
+        QML_FILES views/GPSDataDisplay.qml
+        QML_FILES views/GPSDataRow.qml
+        QML_FILES views/VisualizationPanel.qml
+        QML_FILES views/ThermalCameraControls.qml
+        QML_FILES views/ThermalCameraDisplay.qml
+        QML_FILES views/ThermalAnalysisSection.qml
+        QML_FILES views/PanelOverlay.qml
+        QML_FILES views/FlashEffect.qml
 )
 
 # Qt for iOS sets MACOSX_BUNDLE_GUI_IDENTIFIER automatically since Qt 6.1.

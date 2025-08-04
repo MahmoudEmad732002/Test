@@ -1,6 +1,37 @@
 <RCC>
   <qresource prefix="/qt/qml/untitled/">
     <file alias="Main.qml">C:/Users/mahmo/Documents/untitled/Main.qml</file>
+    <file alias="views/MainContentView.qml">C:/Users/mahmo/Documents/untitled/views/MainContentView.qml</file>
+    <file alias="views/TopControlBar.qml">C:/Users/mahmo/Documents/untitled/views/TopControlBar.qml</file>
+    <file alias="views/TopBarButton.qml">C:/Users/mahmo/Documents/untitled/views/TopBarButton.qml</file>
+    <file alias="views/CameraControlBar.qml">C:/Users/mahmo/Documents/untitled/views/CameraControlBar.qml</file>
+    <file alias="views/CameraDisplayArea.qml">C:/Users/mahmo/Documents/untitled/views/CameraDisplayArea.qml</file>
+    <file alias="views/TelemetryPanel.qml">C:/Users/mahmo/Documents/untitled/views/TelemetryPanel.qml</file>
+    <file alias="views/TelemetryDataItem.qml">C:/Users/mahmo/Documents/untitled/views/TelemetryDataItem.qml</file>
+    <file alias="views/PanelHeader.qml">C:/Users/mahmo/Documents/untitled/views/PanelHeader.qml</file>
+    <file alias="views/ControlsPanel.qml">C:/Users/mahmo/Documents/untitled/views/ControlsPanel.qml</file>
+    <file alias="views/JoystickControlSection.qml">C:/Users/mahmo/Documents/untitled/views/JoystickControlSection.qml</file>
+    <file alias="views/JoystickButton.qml">C:/Users/mahmo/Documents/untitled/views/JoystickButton.qml</file>
+    <file alias="views/JoystickSpinBox.qml">C:/Users/mahmo/Documents/untitled/views/JoystickSpinBox.qml</file>
+    <file alias="views/PIDGainsControlSection.qml">C:/Users/mahmo/Documents/untitled/views/PIDGainsControlSection.qml</file>
+    <file alias="views/PIDGainsGroup.qml">C:/Users/mahmo/Documents/untitled/views/PIDGainsGroup.qml</file>
+    <file alias="views/PIDSpinBox.qml">C:/Users/mahmo/Documents/untitled/views/PIDSpinBox.qml</file>
+    <file alias="views/CameraControlSection.qml">C:/Users/mahmo/Documents/untitled/views/CameraControlSection.qml</file>
+    <file alias="views/TestPanel.qml">C:/Users/mahmo/Documents/untitled/views/TestPanel.qml</file>
+    <file alias="views/TestTargetSettings.qml">C:/Users/mahmo/Documents/untitled/views/TestTargetSettings.qml</file>
+    <file alias="views/TestFrameSettings.qml">C:/Users/mahmo/Documents/untitled/views/TestFrameSettings.qml</file>
+    <file alias="views/TestStatusDisplay.qml">C:/Users/mahmo/Documents/untitled/views/TestStatusDisplay.qml</file>
+    <file alias="views/CapturePanel.qml">C:/Users/mahmo/Documents/untitled/views/CapturePanel.qml</file>
+    <file alias="views/MapPanel.qml">C:/Users/mahmo/Documents/untitled/views/MapPanel.qml</file>
+    <file alias="views/PlaneMarker.qml">C:/Users/mahmo/Documents/untitled/views/PlaneMarker.qml</file>
+    <file alias="views/GPSDataDisplay.qml">C:/Users/mahmo/Documents/untitled/views/GPSDataDisplay.qml</file>
+    <file alias="views/GPSDataRow.qml">C:/Users/mahmo/Documents/untitled/views/GPSDataRow.qml</file>
+    <file alias="views/VisualizationPanel.qml">C:/Users/mahmo/Documents/untitled/views/VisualizationPanel.qml</file>
+    <file alias="views/ThermalCameraControls.qml">C:/Users/mahmo/Documents/untitled/views/ThermalCameraControls.qml</file>
+    <file alias="views/ThermalCameraDisplay.qml">C:/Users/mahmo/Documents/untitled/views/ThermalCameraDisplay.qml</file>
+    <file alias="views/ThermalAnalysisSection.qml">C:/Users/mahmo/Documents/untitled/views/ThermalAnalysisSection.qml</file>
+    <file alias="views/PanelOverlay.qml">C:/Users/mahmo/Documents/untitled/views/PanelOverlay.qml</file>
+    <file alias="views/FlashEffect.qml">C:/Users/mahmo/Documents/untitled/views/FlashEffect.qml</file>
   </qresource>
 </RCC>
 

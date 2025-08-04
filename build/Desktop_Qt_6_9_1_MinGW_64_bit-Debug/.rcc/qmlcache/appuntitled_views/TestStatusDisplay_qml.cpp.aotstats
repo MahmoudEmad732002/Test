@@ -1,0 +1,84 @@
+[
+    {
+        "moduleFiles": [
+            {
+                "entries": [
+                    {
+                        "codegenSuccessful": false,
+                        "column": 12,
+                        "durationMicroseconds": 346,
+                        "errorMessage": "Cannot access value for name root",
+                        "functionName": "color",
+                        "line": 5
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 19,
+                        "durationMicroseconds": 152,
+                        "errorMessage": "Cannot access value for name root",
+                        "functionName": "color",
+                        "line": 6
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 23,
+                        "durationMicroseconds": 217,
+                        "errorMessage": "",
+                        "functionName": "fill",
+                        "line": 10
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 19,
+                        "durationMicroseconds": 449,
+                        "errorMessage": "Cannot access value for name testViewModel",
+                        "functionName": "text",
+                        "line": 15
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 23,
+                        "durationMicroseconds": 189,
+                        "errorMessage": "",
+                        "functionName": "wrapMode",
+                        "line": 17
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 20,
+                        "durationMicroseconds": 108,
+                        "errorMessage": "",
+                        "functionName": "width",
+                        "line": 18
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 20,
+                        "durationMicroseconds": 243,
+                        "errorMessage": "Cannot access value for name root",
+                        "functionName": "color",
+                        "line": 19
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 19,
+                        "durationMicroseconds": 331,
+                        "errorMessage": "Cannot access value for name testViewModel",
+                        "functionName": "text",
+                        "line": 23
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 20,
+                        "durationMicroseconds": 4115,
+                        "errorMessage": "Cannot access value for name root",
+                        "functionName": "color",
+                        "line": 26
+                    }
+                ],
+                "filePath": "C:/Users/mahmo/Documents/untitled/views/TestStatusDisplay.qml"
+            }
+        ],
+        "moduleId": "untitled(appuntitled)"
+    }
+]

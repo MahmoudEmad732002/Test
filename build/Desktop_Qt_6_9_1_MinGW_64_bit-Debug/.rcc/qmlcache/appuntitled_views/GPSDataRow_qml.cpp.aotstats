@@ -1,0 +1,44 @@
+[
+    {
+        "moduleFiles": [
+            {
+                "entries": [
+                    {
+                        "codegenSuccessful": false,
+                        "column": 15,
+                        "durationMicroseconds": 145,
+                        "errorMessage": "Cannot access value for name label",
+                        "functionName": "text",
+                        "line": 11
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 16,
+                        "durationMicroseconds": 417,
+                        "errorMessage": "Cannot access value for name root",
+                        "functionName": "color",
+                        "line": 14
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 15,
+                        "durationMicroseconds": 37,
+                        "errorMessage": "Cannot access value for name value",
+                        "functionName": "text",
+                        "line": 19
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 16,
+                        "durationMicroseconds": 512,
+                        "errorMessage": "Cannot access value for name hasGPS",
+                        "functionName": "color",
+                        "line": 21
+                    }
+                ],
+                "filePath": "C:/Users/mahmo/Documents/untitled/views/GPSDataRow.qml"
+            }
+        ],
+        "moduleId": "untitled(appuntitled)"
+    }
+]

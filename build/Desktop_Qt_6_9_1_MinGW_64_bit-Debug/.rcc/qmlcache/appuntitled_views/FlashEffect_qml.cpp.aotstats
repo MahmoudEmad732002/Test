@@ -1,0 +1,52 @@
+[
+    {
+        "moduleFiles": [
+            {
+                "entries": [
+                    {
+                        "codegenSuccessful": true,
+                        "column": 5,
+                        "durationMicroseconds": 322,
+                        "errorMessage": "",
+                        "functionName": "startFlash",
+                        "line": 12
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 19,
+                        "durationMicroseconds": 84,
+                        "errorMessage": "",
+                        "functionName": "fill",
+                        "line": 6
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 17,
+                        "durationMicroseconds": 77,
+                        "errorMessage": "",
+                        "functionName": "target",
+                        "line": 18
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 20,
+                        "durationMicroseconds": 140,
+                        "errorMessage": "",
+                        "functionName": "onStarted",
+                        "line": 24
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 21,
+                        "durationMicroseconds": 102,
+                        "errorMessage": "",
+                        "functionName": "onFinished",
+                        "line": 28
+                    }
+                ],
+                "filePath": "C:/Users/mahmo/Documents/untitled/views/FlashEffect.qml"
+            }
+        ],
+        "moduleId": "untitled(appuntitled)"
+    }
+]

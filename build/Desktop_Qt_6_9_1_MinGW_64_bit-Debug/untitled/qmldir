@@ -2,4 +2,35 @@ module untitled
 typeinfo appuntitled.qmltypes
 prefer :/qt/qml/untitled/
 Main 1.0 Main.qml
+MainContentView 1.0 views/MainContentView.qml
+TopControlBar 1.0 views/TopControlBar.qml
+TopBarButton 1.0 views/TopBarButton.qml
+CameraControlBar 1.0 views/CameraControlBar.qml
+CameraDisplayArea 1.0 views/CameraDisplayArea.qml
+TelemetryPanel 1.0 views/TelemetryPanel.qml
+TelemetryDataItem 1.0 views/TelemetryDataItem.qml
+PanelHeader 1.0 views/PanelHeader.qml
+ControlsPanel 1.0 views/ControlsPanel.qml
+JoystickControlSection 1.0 views/JoystickControlSection.qml
+JoystickButton 1.0 views/JoystickButton.qml
+JoystickSpinBox 1.0 views/JoystickSpinBox.qml
+PIDGainsControlSection 1.0 views/PIDGainsControlSection.qml
+PIDGainsGroup 1.0 views/PIDGainsGroup.qml
+PIDSpinBox 1.0 views/PIDSpinBox.qml
+CameraControlSection 1.0 views/CameraControlSection.qml
+TestPanel 1.0 views/TestPanel.qml
+TestTargetSettings 1.0 views/TestTargetSettings.qml
+TestFrameSettings 1.0 views/TestFrameSettings.qml
+TestStatusDisplay 1.0 views/TestStatusDisplay.qml
+CapturePanel 1.0 views/CapturePanel.qml
+MapPanel 1.0 views/MapPanel.qml
+PlaneMarker 1.0 views/PlaneMarker.qml
+GPSDataDisplay 1.0 views/GPSDataDisplay.qml
+GPSDataRow 1.0 views/GPSDataRow.qml
+VisualizationPanel 1.0 views/VisualizationPanel.qml
+ThermalCameraControls 1.0 views/ThermalCameraControls.qml
+ThermalCameraDisplay 1.0 views/ThermalCameraDisplay.qml
+ThermalAnalysisSection 1.0 views/ThermalAnalysisSection.qml
+PanelOverlay 1.0 views/PanelOverlay.qml
+FlashEffect 1.0 views/FlashEffect.qml
 
